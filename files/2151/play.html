@@ -1,0 +1,12 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+    <title>AMA — v2 v2 9x16 vonly</title><body style="margin:0;background:#0d0b07;color:#ffe9a8;font-family:Georgia,serif;text-align:center">
+    <p style="font-size:40px;letter-spacing:12px;color:#d4af37;font-weight:bold;margin:18px">AMA</p>
+    <h1 style="font-size:28px;padding:0 14px">v2 v2 9x16 vonly</h1>
+    <video id=v controls playsinline style="width:100%;max-width:1100px;max-height:75vh;background:#000"></video>
+    <p style="font-size:19px"><a style="color:#ffd95e" href="index.m3u8">Direct stream URL (m3u8)</a> ·
+    <a style="color:#ffd95e" href="https://amalliance27-bit.github.io/AMA-LAB-Connection/genesis-archive/">Genesis Archive</a></p>
+    <script src="https://cdn.jsdelivr.net/npm/hls.js@1"></script>
+    <script>var v=document.getElementById('v'),s='index.m3u8';
+    if(v.canPlayType('application/vnd.apple.mpegurl'))v.src=s;
+    else if(window.Hls&&Hls.isSupported()){var h=new Hls();h.loadSource(s);h.attachMedia(v)}
+    else v.src=s;</script>
